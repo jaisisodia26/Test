@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Company Model Cleaner</Name>
+    <Assembly>C:\Path\To\Company.ModelCleaner.dll</Assembly>
+    <AddInId>5D7A8E35-8F03-4EF6-81AF-D3BE7EC7BA9A</AddInId>
+    <FullClassName>Company.ModelCleaner.App</FullClassName>
+    <VendorId>COMP</VendorId>
+    <VendorDescription>Company standards model cleaning add-in.</VendorDescription>
+  </AddIn>
+</RevitAddIns>
